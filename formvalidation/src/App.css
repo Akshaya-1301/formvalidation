@@ -1,0 +1,122 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: white;
+  color:black;
+}
+
+/* centers everything */
+.app-container {
+  display: flex;
+  align-items: center;  
+  justify-content: center; 
+  height: 100vh;
+  width: 100vw;
+  padding: 20px;
+}
+
+
+/* Wrapper around the form */
+.form-wrapper {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 800px; /* increased slightly for balance */
+  color:black;
+  margin: auto; /* ensures center alignment */
+}
+
+/* Title */
+.form-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Grid layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* mobile default */
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr; /* 2 equal columns */
+    gap: 1.5rem 2rem; /* row gap + wider column gap */
+  }
+}
+
+/* Labels */
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: black;
+}
+
+/* Input, select, date */
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid black;
+  border-radius: 8px;
+  background:white;
+  color: black;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+}
+
+/* Terms & checkbox */
+.terms-container {
+  grid-column: span 2;
+}
+
+.terms-label {
+  font-size: 14px;
+}
+
+.terms-checkbox {
+  margin-right: 8px;
+}
+
+/* Error messages */
+.error-message {
+  color: #ff6b6b;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Submit button */
+.submit-container {
+  grid-column: span 2;
+  text-align: center;
+}
+
+.submit-button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.submit-button:hover {
+  background: #1d4ed8;
+} 
